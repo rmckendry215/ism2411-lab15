@@ -95,3 +95,5 @@ summary["average_order"] = summary["sum"] / summary["count"]
 
 print(summary)
 
+# Exercise 7 - Added the Code Organization sections. 
+
