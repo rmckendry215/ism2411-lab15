@@ -9,7 +9,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 # Q1: Revenue by region
-
+# Exercise 1
 print("--- Exercise 1 ---")
 
 df = pd.read_csv("data/clean_sales.csv")
@@ -25,3 +25,25 @@ plt.xlabel("Region")
 plt.ylabel("Total Revenue ($)")
 plt.savefig("charts/q1_revenue_by_region.png")
 plt.close()
+
+# Q2: Monthly revenue trend
+# Exercise 2
+print("--- Exercise 2 ---")
+
+df["order_date"] = pd.to_datetime(df["order_date"])
+df["month"] = df["order_date"].dt.month
+
+monthly = df.groupby("month")["revenue"].sum().reset_index()
+
+print(monthly)
+
+plt.plot(monthly["month"], monthly["revenue"], marker="o")
+plt.title("Monthly Revenue Trend")
+plt.xlabel("Month")
+plt.ylabel("Total Revenue ($)")
+plt.xticks(range(1, 13))
+plt.savefig("charts/q2_monthly_trend.png")
+plt.close()
+
+print(monthly["revenue"].mean())
+print(monthly["revenue"].max())
