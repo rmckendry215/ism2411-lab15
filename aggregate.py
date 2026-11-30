@@ -97,3 +97,14 @@ print(summary)
 
 # Exercise 7 - Added the Code Organization sections. 
 
+
+# Reflection Questions:
+
+# 1. Look at each of your four charts. If someone who had never seen this dataset looked at them for 10 seconds, could they state the key finding? If not, what needs to change?
+# I think someone could understand my charts because they all have titles and labels that explain what the data is showing.
+
+# 2. Practice writing a sentence with numbers and context for each of your three required charts.
+# The South had the highest revenue at $605,454.95, which was about 28.6% above the regional average. December had the highest monthly revenue at $199,684.11, which was about 26.5% above average. The average order value was $409.32, while the median was only $144.99, showing how larger orders affected the average.
+
+# 3. This lab is the capstone dress rehearsal. What felt difficult or unclear?
+# The hardest part for me was learning how to create the different charts because most of the code was new to me. Once I understood what each line did, it became easier.
