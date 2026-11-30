@@ -47,3 +47,17 @@ plt.close()
 
 print(monthly["revenue"].mean())
 print(monthly["revenue"].max())
+
+# Q3: Order size distribution
+# Exercise 3
+print("--- Exercise 3 ---")
+
+plt.hist(df["revenue"], bins=20)
+plt.title("Order Size Distribution")
+plt.xlabel("Revenue ($)")
+plt.ylabel("Number of Orders")
+plt.savefig("charts/q3_order_distribution.png")
+plt.close()
+
+print("Median:", df["revenue"].median())
+print("Mean:", df["revenue"].mean())
