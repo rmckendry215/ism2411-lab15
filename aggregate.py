@@ -7,6 +7,7 @@
 
 import pandas as pd
 import matplotlib.pyplot as plt
+import seaborn as sns
 
 # Q1: Revenue by region
 # Exercise 1
@@ -52,12 +53,13 @@ print(monthly["revenue"].max())
 # Exercise 3
 print("--- Exercise 3 ---")
 
-plt.hist(df["revenue"], bins=20)
+sns.histplot(df["revenue"], bins=20)
 plt.title("Order Size Distribution")
 plt.xlabel("Revenue ($)")
 plt.ylabel("Number of Orders")
 plt.savefig("charts/q3_order_distribution.png")
 plt.close()
+# I noticed that the Seaborn chart looks a little different, but it shows the same information.
 
 print("Median:", df["revenue"].median())
 print("Mean:", df["revenue"].mean())
