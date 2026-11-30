@@ -61,3 +61,23 @@ plt.close()
 
 print("Median:", df["revenue"].median())
 print("Mean:", df["revenue"].mean())
+
+# Q4: Revenue by product category
+# Exercise 4
+print("--- Exercise 4 ---")
+
+category = df.groupby("product_category")["revenue"].sum().reset_index()
+category = category.sort_values("revenue", ascending=False)
+
+print(category)
+
+# I chose a bar chart b/c it makes it easy to compare revenue between the product categories.
+
+plt.bar(category["product_category"], category["revenue"])
+plt.title("Revenue by Product Category")
+plt.xlabel("Product Category")
+plt.ylabel("Total Revenue ($)")
+plt.xticks(rotation=45)
+plt.tight_layout()
+plt.savefig("charts/q4_custom.png")
+plt.close()
