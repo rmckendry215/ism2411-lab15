@@ -83,3 +83,15 @@ plt.xticks(rotation=45)
 plt.tight_layout()
 plt.savefig("charts/q4_custom.png")
 plt.close()
+
+# Exercise 5 - Changed Seaborn chart. Followed the instructions on lab assignment. 
+
+# Exercise 6
+print("--- Exercise 6 ---")
+
+summary = df.groupby("region")["revenue"].agg(["sum", "count"])
+
+summary["average_order"] = summary["sum"] / summary["count"]
+
+print(summary)
+
